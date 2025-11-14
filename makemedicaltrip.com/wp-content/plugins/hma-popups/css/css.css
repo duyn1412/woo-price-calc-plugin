@@ -1,0 +1,98 @@
+.hma_popup{
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 100000;
+    overflow: hidden;
+    -webkit-overflow-scrolling: touch;
+    outline: 0;
+    background-color: rgba(0, 86, 198, 0.5);
+    transition: opacity .15s linear;
+    overflow-y: scroll;
+    background-size: 10%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.hma_popup_inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+.hma_popup_content {
+    width: 100%;
+    max-width: 600px;
+    padding: 15px;
+    float: left;
+}
+.hma_popup_body {
+    background-color: #fff;
+    position: relative;
+}
+.hma_popup_right,.hma_popup_left {
+    width: 50%;
+    display: inline-block;
+    float: left;
+}
+.hma_popup_headeing, .hma_popup_subheading {
+    text-align: center;
+    display: block;
+    float: left;
+    width: 100%;
+}
+.hma_popup_headeing {
+    font-weight: bold;
+    font-size: 30px;
+}
+.hma_popup_subheading {
+    font-size: 20px;
+    margin: 15px 0;
+    color: gray;
+}
+.hma_popup_right {
+    padding-left: 15px;
+    padding-top: 30px;
+    position: relative;
+}
+.hma_close_popup {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    color: red;
+    border: 1px solid;
+    width: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    height: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    /* font-family: unset; */
+}
+.hma_popup_pointer_arrow {
+    background-image: url(../images/icon-with-a-curved-arrow-11.jpg);
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    background-size: cover;
+    transform: rotate(15deg);
+    left: 0;
+}
+.hma_popup_left {
+    border: 3px solid #C7DFFA;
+    padding: 7px;
+}
+.hma_popup .wpcf7 input[type="submit"] {
+    background-color: orange !important;
+}
+.hma_popup_country {
+    height: 48px !important;
+    border: 2px solid #c1c1c1 ! important;
+    background-size: contain;
+}
